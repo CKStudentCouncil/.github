@@ -201,9 +201,9 @@ Longest legislation
 | [Law and Documents System](https://law.cksc.tw)<br><sub>law.cksc.tw · source: [`Legislation`](https://github.com/CKStudentCouncil/Legislation)</sub> | The central record of the Constitution, laws, orders and official documents: full-text search, amendment history, proposed amendments and case tracking |
 | [Parliament System](https://parliament.cksc.tw)<br><sub>parliament.cksc.tw · source: [`Platform`](https://github.com/CKStudentCouncil/Platform)</sub> | Student Council sign-in, agendas and votes, motions and co-signatures, and attendance reports, linked to the Law and Documents System |
 | [Club database](https://club.cksc.tw)<br><sub>club.cksc.tw · source: [`ClubHub`](https://github.com/CKStudentCouncil/ClubHub)</sub> | The official club fair platform, with more than 50 Chien Kuo clubs; an interactive stall map, tag filters, likes and favourites |
-| [Anniversary souvenirs](https://souvenir.cksc.tw)<br><sub>souvenir.cksc.tw · source: [`Souvenir`](https://github.com/CKStudentCouncil/Souvenir)</sub> | Online orders and order tracking for school anniversary souvenirs; officers manage payment and collection |
-| [Dance tickets](https://tickets.cksc.tw)<br><sub>tickets.cksc.tw · source not public</sub> | Official ticketing for the Chien Kuo dance (CK Party Night): online booking, order tracking and ticket collection, and a way to report ticket touts |
-| Partner shops<br><sub>source: [`CKSC-Promo`](https://github.com/CKStudentCouncil/CKSC-Promo)</sub> | Lets Chien Kuo and Taipei First Girls' students and staff find partner shops, their locations and discounts |
+| [CK Souvenirs](https://souvenir.cksc.tw)<br><sub>souvenir.cksc.tw · source: [`Souvenir`](https://github.com/CKStudentCouncil/Souvenir)</sub> | Online orders and order tracking for school anniversary souvenirs; officers manage payment and collection |
+| [CK Tickets](https://tickets.cksc.tw)<br><sub>tickets.cksc.tw · source not public</sub> | Official ticketing for the Chien Kuo dance (CK Party Night): online booking, order tracking and ticket collection, and a way to report ticket touts |
+| [Partner Stores](https://cktfgpromo.cksc.tw)<br><sub>source: [`CKSC-Promo`](https://github.com/CKStudentCouncil/CKSC-Promo)</sub> | Lets Chien Kuo and Taipei First Girls' students and staff find partner shops, their locations and discounts |
 
 Other websites
 
