@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 410" width="480" height="410" role="img" aria-label="各期間公開公文數：79-1 共 99 份（行政部門 36、班代大會 46、評議委員會 17）；79-2 共 378 份（行政部門 133、班代大會 161、評議委員會 83）；80-1 共 315 份（行政部門 71、班代大會 60、評議委員會 184）；80-2 共 436 份（行政部門 107、班代大會 158、評議委員會 171）；81-1 共 105 份（行政部門 32、班代大會 41、評議委員會 32）。" xml:lang="zh-Hant-TW">
+<title>各期間公開公文數：79-1 共 99 份（行政部門 36、班代大會 46、評議委員會 17）；79-2 共 378 份（行政部門 133、班代大會 161、評議委員會 83）；80-1 共 315 份（行政部門 71、班代大會 60、評議委員會 184）；80-2 共 436 份（行政部門 107、班代大會 158、評議委員會 171）；81-1 共 105 份（行政部門 32、班代大會 41、評議委員會 32）。</title>
+<style>
+.serif{font-family:'Noto Serif TC','Source Han Serif TC','Songti TC','STSong','PMingLiU',serif}
+.sans{font-family:'PingFang TC','Noto Sans TC','Source Han Sans TC','Microsoft JhengHei',system-ui,sans-serif}
+.num{font-variant-numeric:tabular-nums}
+.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+.fade{animation:fade .7s ease-out both}
+.pop{animation:pop .8s cubic-bezier(.2,.8,.25,1.15) both;transform-box:fill-box;transform-origin:center}
+.draw{stroke-dasharray:1;animation:draw 1s cubic-bezier(.45,0,.2,1) both}
+.growx{animation:growx .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:0 50%}
+.growy{animation:growy .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:50% 100%}
+.pulse{opacity:0;animation:pulse 2.6s ease-out 3.4s infinite;transform-box:fill-box;transform-origin:center}
+.flow{opacity:0;offset-rotate:0deg}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.86)}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes growy{from{transform:scaleY(0)}}
+@keyframes pulse{0%{opacity:.75;transform:scale(1)}100%{opacity:0;transform:scale(2.8)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse,.flow{display:none}}
+@media (prefers-color-scheme:dark){[fill="#ffffff"]{fill:#0d1117}[stroke="#ffffff"]{stroke:#0d1117}[stop-color="#ffffff"]{stop-color:#0d1117}[fill="#1f2328"]{fill:#e6edf3}[stroke="#1f2328"]{stroke:#e6edf3}[stop-color="#1f2328"]{stop-color:#e6edf3}[fill="#59636e"]{fill:#9198a1}[stroke="#59636e"]{stroke:#9198a1}[stop-color="#59636e"]{stop-color:#9198a1}[fill="#d1d9e0"]{fill:#3d444d}[stroke="#d1d9e0"]{stroke:#3d444d}[stop-color="#d1d9e0"]{stop-color:#3d444d}[fill="#80611a"]{fill:#d6b25e}[stroke="#80611a"]{stroke:#d6b25e}[stop-color="#80611a"]{stop-color:#d6b25e}[fill="#6b4f78"]{fill:#c3a9d0}[stroke="#6b4f78"]{stroke:#c3a9d0}[stop-color="#6b4f78"]{stop-color:#c3a9d0}[fill="#24427c"]{fill:#93abe0}[stroke="#24427c"]{stroke:#93abe0}[stop-color="#24427c"]{stop-color:#93abe0}[fill="#a874bd"]{fill:#b785cb}[stroke="#a874bd"]{stroke:#b785cb}[stop-color="#a874bd"]{stop-color:#b785cb}[fill="#a4780e"]{fill:#c09337}[stroke="#a4780e"]{stroke:#c09337}[stop-color="#a4780e"]{stop-color:#c09337}[fill="#254c96"]{fill:#3860ac}[stroke="#254c96"]{stroke:#3860ac}[stop-color="#254c96"]{stop-color:#3860ac}[fill="#24292f"]{fill:#c9d1d9}[stroke="#24292f"]{stroke:#c9d1d9}[stop-color="#24292f"]{stop-color:#c9d1d9}[fill="#afb8c1"]{fill:#545d68}[stroke="#afb8c1"]{stroke:#545d68}[stop-color="#afb8c1"]{stop-color:#545d68}}</style>
+<rect x="0.0" y="11" width="13" height="13" rx="3" fill="#a874bd"/>
+<text class="sans" x="19.0" y="22.0" font-size="15" fill="#1f2328" text-anchor="start">行政部門</text>
+<rect x="97.0" y="11" width="13" height="13" rx="3" fill="#a4780e"/>
+<text class="sans" x="116.0" y="22.0" font-size="15" fill="#1f2328" text-anchor="start">班代大會</text>
+<rect x="194.0" y="11" width="13" height="13" rx="3" fill="#254c96"/>
+<text class="sans" x="213.0" y="22.0" font-size="15" fill="#1f2328" text-anchor="start">評議委員會</text>
+<rect x="306.0" y="11" width="13" height="13" rx="3" fill="#afb8c1"/>
+<text class="sans" x="325.0" y="22.0" font-size="15" fill="#1f2328" text-anchor="start">其他</text>
+<text class="sans" x="0.0" y="50.0" font-size="14" fill="#59636e" text-anchor="start">公開公文・統計至 2026-12-12</text>
+<text class="sans num" x="0.0" y="94.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="600">79-1<tspan dx="10" font-size="14" font-weight="400" fill="#59636e">2024.8–2025.1</tspan></text>
+<g class="growx" style="animation-delay:0.15s"><path d="M0.0,104.0h33.3a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-33.3z" fill="#a874bd"/><path d="M35.3,104.0h43.2a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-43.2z" fill="#a4780e"/><path d="M80.5,104.0h12.7a4,4 0 0 1 4,4v14.0a4,4 0 0 1 -4,4h-12.7z" fill="#254c96"/></g>
+<text class="sans num fade" x="105.2" y="121.0" font-size="16" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.75s">99</text>
+<text class="sans num" x="0.0" y="162.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="600">79-2<tspan dx="10" font-size="14" font-weight="400" fill="#59636e">2025.2–2025.7</tspan></text>
+<g class="growx" style="animation-delay:0.24s"><path d="M0.0,172.0h128.6a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-128.6z" fill="#a874bd"/><path d="M130.6,172.0h156.0a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-156.0z" fill="#a4780e"/><path d="M288.6,172.0h79.5a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-79.5z" fill="#254c96"/><path d="M370.1,172.0h0.0a0.981651376146789,0.981651376146789 0 0 1 0.981651376146789,0.981651376146789v20.0a0.981651376146789,0.981651376146789 0 0 1 -0.981651376146789,0.981651376146789h-0.0z" fill="#afb8c1"/></g>
+<text class="sans num fade" x="379.1" y="189.0" font-size="16" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.84s">378</text>
+<text class="sans num" x="0.0" y="230.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="600">80-1<tspan dx="10" font-size="14" font-weight="400" fill="#59636e">2025.8–2026.1</tspan></text>
+<g class="growx" style="animation-delay:0.33s"><path d="M0.0,240.0h67.7a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-67.7z" fill="#a874bd"/><path d="M69.7,240.0h56.9a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-56.9z" fill="#a4780e"/><path d="M128.6,240.0h176.6a4,4 0 0 1 4,4v14.0a4,4 0 0 1 -4,4h-176.6z" fill="#254c96"/></g>
+<text class="sans num fade" x="317.2" y="257.0" font-size="16" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.93s">315</text>
+<text class="sans num" x="0.0" y="298.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="600">80-2<tspan dx="10" font-size="14" font-weight="400" fill="#59636e">2026.2–2026.7</tspan></text>
+<g class="growx" style="animation-delay:0.42s"><path d="M0.0,308.0h103.0a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-103.0z" fill="#a874bd"/><path d="M105.0,308.0h153.1a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-153.1z" fill="#a4780e"/><path d="M260.1,308.0h163.9a4,4 0 0 1 4,4v14.0a4,4 0 0 1 -4,4h-163.9z" fill="#254c96"/></g>
+<text class="sans num fade" x="436.0" y="325.0" font-size="16" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:1.02s">436</text>
+<text class="sans num" x="0.0" y="366.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="600">81-1<tspan dx="10" font-size="14" font-weight="400" fill="#59636e">2026.8–2027.1・進行中</tspan></text>
+<g class="growx" style="animation-delay:0.51s"><path d="M0.0,376.0h29.4a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-29.4z" fill="#a874bd"/><path d="M31.4,376.0h38.2a0,0 0 0 1 0,0v22.0a0,0 0 0 1 0,0h-38.2z" fill="#a4780e"/><path d="M71.7,376.0h27.4a4,4 0 0 1 4,4v14.0a4,4 0 0 1 -4,4h-27.4z" fill="#254c96"/></g>
+<text class="sans num fade" x="111.1" y="393.0" font-size="16" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:1.11s">105</text>
+<circle class="pulse" cx="97.1" cy="387" r="5" fill="none" stroke="#1f2328" stroke-width="1.5" style="animation-delay:1.51s"/>
+</svg>

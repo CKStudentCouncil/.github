@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="建中班聯, Taipei Municipal Chien Kuo High School Student Council. Article 1 of its Constitution, set vertically in Chinese: CKSC is the student self-governing organisation that represents all members of Taipei Municipal Chien Kuo High School." xml:lang="en-GB">
+<title>建中班聯, Taipei Municipal Chien Kuo High School Student Council. Article 1 of its Constitution, set vertically in Chinese: CKSC is the student self-governing organisation that represents all members of Taipei Municipal Chien Kuo High School.</title>
+<style>
+.serif{font-family:'Noto Serif TC','Source Han Serif TC','Songti TC','STSong','PMingLiU',serif}
+.sans{font-family:'PingFang TC','Noto Sans TC','Source Han Sans TC','Microsoft JhengHei',system-ui,sans-serif}
+.num{font-variant-numeric:tabular-nums}
+.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+.fade{animation:fade .7s ease-out both}
+.pop{animation:pop .8s cubic-bezier(.2,.8,.25,1.15) both;transform-box:fill-box;transform-origin:center}
+.draw{stroke-dasharray:1;animation:draw 1s cubic-bezier(.45,0,.2,1) both}
+.growx{animation:growx .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:0 50%}
+.growy{animation:growy .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:50% 100%}
+.pulse{opacity:0;animation:pulse 2.6s ease-out 3.4s infinite;transform-box:fill-box;transform-origin:center}
+.flow{opacity:0;offset-rotate:0deg}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.86)}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes growy{from{transform:scaleY(0)}}
+@keyframes pulse{0%{opacity:.75;transform:scale(1)}100%{opacity:0;transform:scale(2.8)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse,.flow{display:none}}
+</style>
+<text class="serif rise" x="0.0" y="128.0" font-size="84" fill="#1f2328" text-anchor="start" font-weight="700" letter-spacing="6" style="animation-delay:0.00s">建中班聯</text>
+<text class="serif rise" x="4.0" y="176.0" font-size="20" fill="#1f2328" text-anchor="start" letter-spacing="2" style="animation-delay:0.15s">臺北市立建國高級中學班聯會</text>
+<text class="serif rise" x="4.0" y="208.0" font-size="20" fill="#59636e" text-anchor="start" style="animation-delay:0.30s" font-style="italic">Chien Kuo High School Student Council</text>
+<path class="draw" d="M4,240 H520" fill="none" stroke="#80611a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:0.55s;animation-duration:1.10s"/>
+<path class="pop" d="M528,234 h16 l-8,12 z" fill="#80611a" style="animation-delay:1.55s"/>
+<text class="sans rise" x="4.0" y="280.0" font-size="13" fill="#59636e" text-anchor="start" letter-spacing="2.5" style="animation-delay:0.80s">SINCE 1961  ·  81ST TERM</text>
+<path class="draw" d="M760,36 V284" fill="none" stroke="#d1d9e0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:0.50s;animation-duration:1.20s"/>
+<text class="serif fade" x="904.0" y="46.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:0.90s">本</text>
+<text class="serif fade" x="904.0" y="65.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:0.95s">會</text>
+<text class="serif fade" x="904.0" y="85.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:0.99s">為</text>
+<text class="serif fade" x="904.0" y="104.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.04s">臺</text>
+<text class="serif fade" x="904.0" y="124.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.08s">北</text>
+<text class="serif fade" x="904.0" y="143.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.12s">市</text>
+<text class="serif fade" x="904.0" y="163.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.17s">立</text>
+<text class="serif fade" x="904.0" y="182.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.22s">建</text>
+<text class="serif fade" x="904.0" y="202.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.26s">國</text>
+<text class="serif fade" x="904.0" y="221.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.30s">高</text>
+<text class="serif fade" x="904.0" y="241.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.35s">級</text>
+<text class="serif fade" x="904.0" y="260.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.40s">中</text>
+<text class="serif fade" x="904.0" y="280.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.44s">學</text>
+<text class="serif fade" x="870.0" y="46.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.48s">代</text>
+<text class="serif fade" x="870.0" y="65.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.53s">表</text>
+<text class="serif fade" x="870.0" y="85.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.57s">會</text>
+<text class="serif fade" x="870.0" y="104.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.62s">員</text>
+<text class="serif fade" x="870.0" y="124.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.67s">全</text>
+<text class="serif fade" x="870.0" y="143.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.71s">體</text>
+<text class="serif fade" x="870.0" y="163.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.75s">之</text>
+<text class="serif fade" x="870.0" y="182.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.80s">學</text>
+<text class="serif fade" x="870.0" y="202.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.84s">生</text>
+<text class="serif fade" x="870.0" y="221.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.89s">自</text>
+<text class="serif fade" x="870.0" y="241.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.94s">治</text>
+<text class="serif fade" x="870.0" y="260.5" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:1.98s">組</text>
+<text class="serif fade" x="870.0" y="280.0" font-size="18" fill="#1f2328" text-anchor="middle" style="animation-delay:2.02s">織</text>
+<text class="sans fade" x="826.0" y="280.0" font-size="11" fill="#59636e" text-anchor="start" letter-spacing="2" style="animation-delay:2.20s" transform="rotate(-90 826 280)">CONSTITUTION · ARTICLE 1</text>
+</svg>

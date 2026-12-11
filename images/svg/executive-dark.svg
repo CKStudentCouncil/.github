@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 336" width="960" height="336" role="img" aria-label="行政部門組織：主席、副主席之下設行政祕書與選舉委員會（相當股級之獨立機關），並設學生權益股、活動股、總務股、服務股、文宣股、公共關係股、資訊股。" xml:lang="zh-Hant-TW">
+<title>行政部門組織：主席、副主席之下設行政祕書與選舉委員會（相當股級之獨立機關），並設學生權益股、活動股、總務股、服務股、文宣股、公共關係股、資訊股。</title>
+<style>
+.serif{font-family:'Noto Serif TC','Source Han Serif TC','Songti TC','STSong','PMingLiU',serif}
+.sans{font-family:'PingFang TC','Noto Sans TC','Source Han Sans TC','Microsoft JhengHei',system-ui,sans-serif}
+.num{font-variant-numeric:tabular-nums}
+.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+.fade{animation:fade .7s ease-out both}
+.pop{animation:pop .8s cubic-bezier(.2,.8,.25,1.15) both;transform-box:fill-box;transform-origin:center}
+.draw{stroke-dasharray:1;animation:draw 1s cubic-bezier(.45,0,.2,1) both}
+.growx{animation:growx .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:0 50%}
+.growy{animation:growy .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:50% 100%}
+.pulse{opacity:0;animation:pulse 2.6s ease-out 3.4s infinite;transform-box:fill-box;transform-origin:center}
+.flow{opacity:0;offset-rotate:0deg}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.86)}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes growy{from{transform:scaleY(0)}}
+@keyframes pulse{0%{opacity:.75;transform:scale(1)}100%{opacity:0;transform:scale(2.8)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse,.flow{display:none}}
+@keyframes e0{0%{offset-distance:0%;opacity:0}3%{opacity:1}11.8%{opacity:1}14.8%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
+@keyframes e1{0%{offset-distance:0%;opacity:0}3%{opacity:1}11.8%{opacity:1}14.8%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
+@keyframes e2{0%{offset-distance:0%;opacity:0}3%{opacity:1}68.0%{opacity:1}71.0%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
+@keyframes e3{0%{offset-distance:0%;opacity:0}3%{opacity:1}51.5%{opacity:1}54.5%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
+@keyframes e4{0%{offset-distance:0%;opacity:0}3%{opacity:1}35.1%{opacity:1}38.1%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
+@keyframes e5{0%{offset-distance:0%;opacity:0}3%{opacity:1}18.6%{opacity:1}21.6%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
+@keyframes e6{0%{offset-distance:0%;opacity:0}3%{opacity:1}35.1%{opacity:1}38.1%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
+@keyframes e7{0%{offset-distance:0%;opacity:0}3%{opacity:1}51.5%{opacity:1}54.5%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
+@keyframes e8{0%{offset-distance:0%;opacity:0}3%{opacity:1}68.0%{opacity:1}71.0%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}</style>
+<rect class="pop" x="370.0" y="14" width="220" height="58" rx="12" fill="#c3a9d0" fill-opacity=".07" stroke="#c3a9d0" stroke-width="1.4" style="animation-delay:0.00s"/>
+<text class="serif fade" x="480.0" y="51.0" font-size="22" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:0.10s">主席・副主席</text>
+<path class="draw" d="M480,72 V228" fill="none" stroke="#c3a9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:0.45s;animation-duration:0.70s"/>
+<path class="draw" d="M480,134 H420" fill="none" stroke="#c3a9d0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:0.80s;animation-duration:0.35s"/>
+<path class="draw" d="M480,134 H540" fill="none" stroke="#c3a9d0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:0.80s;animation-duration:0.35s"/>
+<rect class="pop" x="230" y="110" width="190" height="48" rx="10" fill="#c3a9d0" fill-opacity=".07" stroke="#c3a9d0" stroke-width="1.4" style="animation-delay:1.00s"/>
+<text class="serif fade" x="325.0" y="141.0" font-size="18" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.05s">行政祕書</text>
+<rect class="pop" x="540" y="110" width="190" height="48" rx="10" fill="none" stroke="#c3a9d0" stroke-width="1.4" stroke-dasharray="5 4" style="animation-delay:1.10s"/>
+<text class="serif fade" x="635.0" y="141.0" font-size="18" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.15s">選舉委員會</text>
+<text class="sans fade" x="635.0" y="180.0" font-size="12" fill="#9198a1" text-anchor="middle" style="animation-delay:1.30s">相當股級之獨立機關</text>
+<path class="draw" d="M480,228 H72" fill="none" stroke="#c3a9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.15s;animation-duration:0.60s"/>
+<path class="draw" d="M480,228 H888" fill="none" stroke="#c3a9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.15s;animation-duration:0.60s"/>
+<path class="draw" d="M72,228 V252" fill="none" stroke="#c3a9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.71s;animation-duration:0.20s"/>
+<rect class="pop" x="9" y="252" width="126" height="68" rx="10" fill="#c3a9d0" fill-opacity=".07" stroke="#c3a9d0" stroke-width="1.4" style="animation-delay:1.86s"/>
+<text class="serif fade" x="72.0" y="284.0" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.91s">學生權益股</text>
+<text class="sans fade" x="72.0" y="306.0" font-size="13" fill="#9198a1" text-anchor="middle" style="animation-delay:1.96s">權益・校規</text>
+<path class="draw" d="M208,228 V252" fill="none" stroke="#c3a9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.59s;animation-duration:0.20s"/>
+<rect class="pop" x="145" y="252" width="126" height="68" rx="10" fill="#c3a9d0" fill-opacity=".07" stroke="#c3a9d0" stroke-width="1.4" style="animation-delay:1.74s"/>
+<text class="serif fade" x="208.0" y="284.0" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.79s">活動股</text>
+<text class="sans fade" x="208.0" y="306.0" font-size="13" fill="#9198a1" text-anchor="middle" style="animation-delay:1.84s">活動・聯展</text>
+<path class="draw" d="M344,228 V252" fill="none" stroke="#c3a9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.47s;animation-duration:0.20s"/>
+<rect class="pop" x="281" y="252" width="126" height="68" rx="10" fill="#c3a9d0" fill-opacity=".07" stroke="#c3a9d0" stroke-width="1.4" style="animation-delay:1.62s"/>
+<text class="serif fade" x="344.0" y="284.0" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.67s">總務股</text>
+<text class="sans fade" x="344.0" y="306.0" font-size="13" fill="#9198a1" text-anchor="middle" style="animation-delay:1.72s">預算・會產</text>
+<path class="draw" d="M480,228 V252" fill="none" stroke="#c3a9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.35s;animation-duration:0.20s"/>
+<rect class="pop" x="417" y="252" width="126" height="68" rx="10" fill="#c3a9d0" fill-opacity=".07" stroke="#c3a9d0" stroke-width="1.4" style="animation-delay:1.50s"/>
+<text class="serif fade" x="480.0" y="284.0" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.55s">服務股</text>
+<text class="sans fade" x="480.0" y="306.0" font-size="13" fill="#9198a1" text-anchor="middle" style="animation-delay:1.60s">特約・紀念品</text>
+<path class="draw" d="M616,228 V252" fill="none" stroke="#c3a9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.47s;animation-duration:0.20s"/>
+<rect class="pop" x="553" y="252" width="126" height="68" rx="10" fill="#c3a9d0" fill-opacity=".07" stroke="#c3a9d0" stroke-width="1.4" style="animation-delay:1.62s"/>
+<text class="serif fade" x="616.0" y="284.0" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.67s">文宣股</text>
+<text class="sans fade" x="616.0" y="306.0" font-size="13" fill="#9198a1" text-anchor="middle" style="animation-delay:1.72s">刊物・文宣</text>
+<path class="draw" d="M752,228 V252" fill="none" stroke="#c3a9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.59s;animation-duration:0.20s"/>
+<rect class="pop" x="689" y="252" width="126" height="68" rx="10" fill="#c3a9d0" fill-opacity=".07" stroke="#c3a9d0" stroke-width="1.4" style="animation-delay:1.74s"/>
+<text class="serif fade" x="752.0" y="284.0" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.79s">公共關係股</text>
+<text class="sans fade" x="752.0" y="306.0" font-size="13" fill="#9198a1" text-anchor="middle" style="animation-delay:1.84s">友校・社群</text>
+<path class="draw" d="M888,228 V252" fill="none" stroke="#c3a9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.71s;animation-duration:0.20s"/>
+<rect class="pop" x="825" y="252" width="126" height="68" rx="10" fill="#d6b25e" fill-opacity=".12" stroke="#d6b25e" stroke-width="2" style="animation-delay:1.86s"/>
+<text class="serif fade" x="888.0" y="284.0" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.91s">資訊股</text>
+<text class="sans fade" x="888.0" y="306.0" font-size="13" fill="#d6b25e" text-anchor="middle" style="animation-delay:1.96s">會網・系統</text>
+<circle class="flow" r="3.4" fill="#c3a9d0" style="offset-path:path('M480,72 V134 H420');animation:e0 5.5s linear 2.60s infinite"/>
+<circle class="flow" r="3.4" fill="#c3a9d0" style="offset-path:path('M480,72 V134 H540');animation:e1 5.5s linear 2.60s infinite"/>
+<circle class="flow" r="3.4" fill="#c3a9d0" style="offset-path:path('M480,72 V228 H72 V250');animation:e2 5.5s linear 2.60s infinite"/>
+<circle class="flow" r="3.4" fill="#c3a9d0" style="offset-path:path('M480,72 V228 H208 V250');animation:e3 5.5s linear 2.60s infinite"/>
+<circle class="flow" r="3.4" fill="#c3a9d0" style="offset-path:path('M480,72 V228 H344 V250');animation:e4 5.5s linear 2.60s infinite"/>
+<circle class="flow" r="3.4" fill="#c3a9d0" style="offset-path:path('M480,72 V228 H480 V250');animation:e5 5.5s linear 2.60s infinite"/>
+<circle class="flow" r="3.4" fill="#c3a9d0" style="offset-path:path('M480,72 V228 H616 V250');animation:e6 5.5s linear 2.60s infinite"/>
+<circle class="flow" r="3.4" fill="#c3a9d0" style="offset-path:path('M480,72 V228 H752 V250');animation:e7 5.5s linear 2.60s infinite"/>
+<circle class="flow" r="3.4" fill="#c3a9d0" style="offset-path:path('M480,72 V228 H888 V250');animation:e8 5.5s linear 2.60s infinite"/>
+</svg>

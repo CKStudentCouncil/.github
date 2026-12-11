@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="960" height="230" role="img" aria-label="Timeline: 1961 Grew out of the class leaders' meeting; 1973 First direct election of Chairman; 1980 First club exhibition; 1987 First high-school dance; hair rules lifted; 1990 Joined the Wild Lily movement; 2014 Constitution approved by referendum; 2022 Letter backing votes at 18; 2026 81st term." xml:lang="en-GB">
+<title>Timeline: 1961 Grew out of the class leaders' meeting; 1973 First direct election of Chairman; 1980 First club exhibition; 1987 First high-school dance; hair rules lifted; 1990 Joined the Wild Lily movement; 2014 Constitution approved by referendum; 2022 Letter backing votes at 18; 2026 81st term.</title>
+<style>
+.serif{font-family:'Noto Serif TC','Source Han Serif TC','Songti TC','STSong','PMingLiU',serif}
+.sans{font-family:'PingFang TC','Noto Sans TC','Source Han Sans TC','Microsoft JhengHei',system-ui,sans-serif}
+.num{font-variant-numeric:tabular-nums}
+.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+.fade{animation:fade .7s ease-out both}
+.pop{animation:pop .8s cubic-bezier(.2,.8,.25,1.15) both;transform-box:fill-box;transform-origin:center}
+.draw{stroke-dasharray:1;animation:draw 1s cubic-bezier(.45,0,.2,1) both}
+.growx{animation:growx .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:0 50%}
+.growy{animation:growy .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:50% 100%}
+.pulse{opacity:0;animation:pulse 2.6s ease-out 3.4s infinite;transform-box:fill-box;transform-origin:center}
+.flow{opacity:0;offset-rotate:0deg}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.86)}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes growy{from{transform:scaleY(0)}}
+@keyframes pulse{0%{opacity:.75;transform:scale(1)}100%{opacity:0;transform:scale(2.8)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse,.flow{display:none}}
+@keyframes comet{0%{offset-distance:0%;opacity:0}6%{opacity:1}52%{opacity:1}58%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}</style>
+<defs><linearGradient id="comet"><stop offset="0" stop-color="#d6b25e" stop-opacity="0"/><stop offset="1" stop-color="#d6b25e"/></linearGradient></defs>
+<path class="draw" d="M70,130 H890" fill="none" stroke="#d6b25e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:0.20s;animation-duration:2.60s;animation-timing-function:linear"/>
+<path class="draw" d="M70.0,122 V113" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:0.20s;animation-duration:0.20s"/>
+<text class="serif rise" x="64.0" y="66.0" font-size="18" fill="#e6edf3" text-anchor="start" font-weight="700" style="animation-delay:0.25s">1961</text>
+<text class="sans rise" x="64.0" y="86.0" font-size="14" fill="#9198a1" text-anchor="start" style="animation-delay:0.32s">Grew out of the</text>
+<text class="sans rise" x="64.0" y="104.0" font-size="14" fill="#9198a1" text-anchor="start" style="animation-delay:0.32s">class leaders' meeting</text>
+<circle class="pop" cx="70.0" cy="130" r="5" fill="#0d1117" stroke="#d6b25e" stroke-width="2" style="animation-delay:0.20s"/>
+<path class="draw" d="M221.4,138 V147" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:0.68s;animation-duration:0.20s"/>
+<text class="serif rise" x="221.4" y="166.0" font-size="18" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:0.73s">1973</text>
+<text class="sans rise" x="221.4" y="186.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:0.80s">First direct</text>
+<text class="sans rise" x="221.4" y="204.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:0.80s">election of Chairman</text>
+<circle class="pop" cx="221.4" cy="130" r="5" fill="#0d1117" stroke="#d6b25e" stroke-width="2" style="animation-delay:0.68s"/>
+<path class="draw" d="M309.7,122 V113" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:0.96s;animation-duration:0.20s"/>
+<text class="serif rise" x="309.7" y="66.0" font-size="18" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.01s">1980</text>
+<text class="sans rise" x="309.7" y="86.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:1.08s">First club</text>
+<text class="sans rise" x="309.7" y="104.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:1.08s">exhibition</text>
+<circle class="pop" cx="309.7" cy="130" r="5" fill="#0d1117" stroke="#d6b25e" stroke-width="2" style="animation-delay:0.96s"/>
+<path class="draw" d="M398.0,138 V147" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.24s;animation-duration:0.20s"/>
+<text class="serif rise" x="398.0" y="166.0" font-size="18" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.29s">1987</text>
+<text class="sans rise" x="398.0" y="186.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:1.36s">First high-school dance;</text>
+<text class="sans rise" x="398.0" y="204.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:1.36s">hair rules lifted</text>
+<circle class="pop" cx="398.0" cy="130" r="5" fill="#0d1117" stroke="#d6b25e" stroke-width="2" style="animation-delay:1.24s"/>
+<path class="draw" d="M435.8,122 V113" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:1.36s;animation-duration:0.20s"/>
+<text class="serif rise" x="435.8" y="66.0" font-size="18" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:1.41s">1990</text>
+<text class="sans rise" x="435.8" y="86.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:1.48s">Joined the Wild</text>
+<text class="sans rise" x="435.8" y="104.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:1.48s">Lily movement</text>
+<circle class="pop" cx="435.8" cy="130" r="5" fill="#0d1117" stroke="#d6b25e" stroke-width="2" style="animation-delay:1.36s"/>
+<path class="draw" d="M738.6,138 V147" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:2.32s;animation-duration:0.20s"/>
+<text class="serif rise" x="738.6" y="166.0" font-size="18" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:2.37s">2014</text>
+<text class="sans rise" x="738.6" y="186.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:2.44s">Constitution approved</text>
+<text class="sans rise" x="738.6" y="204.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:2.44s">by referendum</text>
+<circle class="pop" cx="738.6" cy="130" r="5" fill="#0d1117" stroke="#d6b25e" stroke-width="2" style="animation-delay:2.32s"/>
+<path class="draw" d="M839.5,122 V113" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:2.64s;animation-duration:0.20s"/>
+<text class="serif rise" x="839.5" y="66.0" font-size="18" fill="#e6edf3" text-anchor="middle" font-weight="700" style="animation-delay:2.69s">2022</text>
+<text class="sans rise" x="839.5" y="86.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:2.76s">Letter backing</text>
+<text class="sans rise" x="839.5" y="104.0" font-size="14" fill="#9198a1" text-anchor="middle" style="animation-delay:2.76s">votes at 18</text>
+<circle class="pop" cx="839.5" cy="130" r="5" fill="#0d1117" stroke="#d6b25e" stroke-width="2" style="animation-delay:2.64s"/>
+<path class="draw" d="M890.0,138 V147" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation-delay:2.80s;animation-duration:0.20s"/>
+<text class="serif rise" x="896.0" y="166.0" font-size="18" fill="#d6b25e" text-anchor="end" font-weight="700" style="animation-delay:2.85s">2026</text>
+<text class="sans rise" x="896.0" y="186.0" font-size="14" fill="#9198a1" text-anchor="end" style="animation-delay:2.92s">81st term</text>
+<circle class="pulse" cx="890.0" cy="130" r="6" fill="none" stroke="#d6b25e" stroke-width="1.5"/>
+<circle class="pop" cx="890.0" cy="130" r="6.5" fill="#d6b25e" style="animation-delay:2.80s"/>
+<g class="flow" style="offset-path:path('M70,130 H882');offset-rotate:auto;animation:comet 6.5s cubic-bezier(.45,0,.55,1) 3.2s infinite"><rect x="-46" y="-1.5" width="46" height="3" rx="1.5" fill="url(#comet)"/><circle r="2.6" fill="#d6b25e"/></g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 374" width="960" height="374" role="img" aria-label="條文最多的 10 部法令：訴訟典 148 條；班代大會組織法 131 條；主席副主席選舉罷免法 92 條；班代大會職權行使法 91 條；預算法 61 條；班代大會議事規則 61 條；評議委員會組織職權行使法 59 條；創制複決暨會員投票法 47 條；憲章 46 條；班級代表行為法 42 條。" xml:lang="zh-Hant-TW">
+<title>條文最多的 10 部法令：訴訟典 148 條；班代大會組織法 131 條；主席副主席選舉罷免法 92 條；班代大會職權行使法 91 條；預算法 61 條；班代大會議事規則 61 條；評議委員會組織職權行使法 59 條；創制複決暨會員投票法 47 條；憲章 46 條；班級代表行為法 42 條。</title>
+<style>
+.serif{font-family:'Noto Serif TC','Source Han Serif TC','Songti TC','STSong','PMingLiU',serif}
+.sans{font-family:'PingFang TC','Noto Sans TC','Source Han Sans TC','Microsoft JhengHei',system-ui,sans-serif}
+.num{font-variant-numeric:tabular-nums}
+.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+.fade{animation:fade .7s ease-out both}
+.pop{animation:pop .8s cubic-bezier(.2,.8,.25,1.15) both;transform-box:fill-box;transform-origin:center}
+.draw{stroke-dasharray:1;animation:draw 1s cubic-bezier(.45,0,.2,1) both}
+.growx{animation:growx .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:0 50%}
+.growy{animation:growy .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:50% 100%}
+.pulse{opacity:0;animation:pulse 2.6s ease-out 3.4s infinite;transform-box:fill-box;transform-origin:center}
+.flow{opacity:0;offset-rotate:0deg}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.86)}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes growy{from{transform:scaleY(0)}}
+@keyframes pulse{0%{opacity:.75;transform:scale(1)}100%{opacity:0;transform:scale(2.8)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse,.flow{display:none}}
+</style>
+<rect x="0" y="11" width="13" height="13" rx="3" fill="#c9d1d9"/>
+<text class="sans" x="19.0" y="22.0" font-size="14" fill="#e6edf3" text-anchor="start">憲章</text>
+<rect x="67" y="11" width="13" height="13" rx="3" fill="#b785cb"/>
+<text class="sans" x="86.0" y="22.0" font-size="14" fill="#e6edf3" text-anchor="start">行政部門</text>
+<rect x="162" y="11" width="13" height="13" rx="3" fill="#c09337"/>
+<text class="sans" x="181.0" y="22.0" font-size="14" fill="#e6edf3" text-anchor="start">班代大會</text>
+<rect x="257" y="11" width="13" height="13" rx="3" fill="#3860ac"/>
+<text class="sans" x="276.0" y="22.0" font-size="14" fill="#e6edf3" text-anchor="start">評議委員會</text>
+<rect x="366" y="11" width="13" height="13" rx="3" fill="#545d68"/>
+<text class="sans" x="385.0" y="22.0" font-size="14" fill="#e6edf3" text-anchor="start">凍結或失效</text>
+<text class="sans" x="960.0" y="22.0" font-size="13" fill="#9198a1" text-anchor="end">依條數・統計至 2026-12-12</text>
+<text class="sans" x="256.0" y="65.0" font-size="15" fill="#e6edf3" text-anchor="end">訴訟典</text>
+<path class="growx" d="M270.0,50.0h626.0a4,4 0 0 1 4,4v12.0a4,4 0 0 1 -4,4h-626.0z" fill="#3860ac" style="animation-delay:0.15s"/>
+<text class="sans num fade" x="910.0" y="65.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="600" style="animation-delay:0.70s">148</text>
+<text class="sans" x="256.0" y="97.0" font-size="15" fill="#e6edf3" text-anchor="end">班代大會組織法</text>
+<path class="growx" d="M270.0,82.0h553.6a4,4 0 0 1 4,4v12.0a4,4 0 0 1 -4,4h-553.6z" fill="#c09337" style="animation-delay:0.22s"/>
+<text class="sans num fade" x="837.6" y="97.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="600" style="animation-delay:0.77s">131</text>
+<text class="sans" x="256.0" y="129.0" font-size="15" fill="#e6edf3" text-anchor="end">主席副主席選舉罷免法</text>
+<path class="growx" d="M270.0,114.0h387.6a4,4 0 0 1 4,4v12.0a4,4 0 0 1 -4,4h-387.6z" fill="#b785cb" style="animation-delay:0.29s"/>
+<text class="sans num fade" x="671.6" y="129.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="600" style="animation-delay:0.84s">92</text>
+<text class="sans" x="256.0" y="161.0" font-size="15" fill="#e6edf3" text-anchor="end">班代大會職權行使法<tspan fill="#9198a1" font-size="13">　凍結或失效</tspan></text>
+<path class="growx" d="M270.0,146.0h383.4a4,4 0 0 1 4,4v12.0a4,4 0 0 1 -4,4h-383.4z" fill="#545d68" style="animation-delay:0.36s"/>
+<text class="sans num fade" x="667.4" y="161.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="600" style="animation-delay:0.91s">91</text>
+<text class="sans" x="256.0" y="193.0" font-size="15" fill="#e6edf3" text-anchor="end">預算法</text>
+<path class="growx" d="M270.0,178.0h255.7a4,4 0 0 1 4,4v12.0a4,4 0 0 1 -4,4h-255.7z" fill="#b785cb" style="animation-delay:0.43s"/>
+<text class="sans num fade" x="539.7" y="193.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="600" style="animation-delay:0.98s">61</text>
+<text class="sans" x="256.0" y="225.0" font-size="15" fill="#e6edf3" text-anchor="end">班代大會議事規則</text>
+<path class="growx" d="M270.0,210.0h255.7a4,4 0 0 1 4,4v12.0a4,4 0 0 1 -4,4h-255.7z" fill="#c09337" style="animation-delay:0.50s"/>
+<text class="sans num fade" x="539.7" y="225.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="600" style="animation-delay:1.05s">61</text>
+<text class="sans" x="256.0" y="257.0" font-size="15" fill="#e6edf3" text-anchor="end">評議委員會組織職權行使法</text>
+<path class="growx" d="M270.0,242.0h247.1a4,4 0 0 1 4,4v12.0a4,4 0 0 1 -4,4h-247.1z" fill="#3860ac" style="animation-delay:0.57s"/>
+<text class="sans num fade" x="531.1" y="257.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="600" style="animation-delay:1.12s">59</text>
+<text class="sans" x="256.0" y="289.0" font-size="15" fill="#e6edf3" text-anchor="end">創制複決暨會員投票法</text>
+<path class="growx" d="M270.0,274.0h196.1a4,4 0 0 1 4,4v12.0a4,4 0 0 1 -4,4h-196.1z" fill="#b785cb" style="animation-delay:0.64s"/>
+<text class="sans num fade" x="480.1" y="289.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="600" style="animation-delay:1.19s">47</text>
+<text class="sans" x="256.0" y="321.0" font-size="15" fill="#e6edf3" text-anchor="end">憲章</text>
+<path class="growx" d="M270.0,306.0h191.8a4,4 0 0 1 4,4v12.0a4,4 0 0 1 -4,4h-191.8z" fill="#c9d1d9" style="animation-delay:0.71s"/>
+<text class="sans num fade" x="475.8" y="321.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="600" style="animation-delay:1.26s">46</text>
+<text class="sans" x="256.0" y="353.0" font-size="15" fill="#e6edf3" text-anchor="end">班級代表行為法<tspan fill="#9198a1" font-size="13">　凍結或失效</tspan></text>
+<path class="growx" d="M270.0,338.0h174.8a4,4 0 0 1 4,4v12.0a4,4 0 0 1 -4,4h-174.8z" fill="#545d68" style="animation-delay:0.78s"/>
+<text class="sans num fade" x="458.8" y="353.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="600" style="animation-delay:1.33s">42</text>
+</svg>

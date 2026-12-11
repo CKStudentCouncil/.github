@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 642" width="480" height="642" role="img" aria-label="法令體系，共 50 部，其中 8 部凍結或失效：憲章 1 部；主席與副主席 3 部；行政部門 6 部；班代大會 6 部；評議委員會 2 部；行政命令 9 部；班代大會命令 8 部；評議委員會命令 4 部；選舉委員會命令 11 部。" xml:lang="zh-Hant-TW">
+<title>法令體系，共 50 部，其中 8 部凍結或失效：憲章 1 部；主席與副主席 3 部；行政部門 6 部；班代大會 6 部；評議委員會 2 部；行政命令 9 部；班代大會命令 8 部；評議委員會命令 4 部；選舉委員會命令 11 部。</title>
+<style>
+.serif{font-family:'Noto Serif TC','Source Han Serif TC','Songti TC','STSong','PMingLiU',serif}
+.sans{font-family:'PingFang TC','Noto Sans TC','Source Han Sans TC','Microsoft JhengHei',system-ui,sans-serif}
+.num{font-variant-numeric:tabular-nums}
+.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+.fade{animation:fade .7s ease-out both}
+.pop{animation:pop .8s cubic-bezier(.2,.8,.25,1.15) both;transform-box:fill-box;transform-origin:center}
+.draw{stroke-dasharray:1;animation:draw 1s cubic-bezier(.45,0,.2,1) both}
+.growx{animation:growx .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:0 50%}
+.growy{animation:growy .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:50% 100%}
+.pulse{opacity:0;animation:pulse 2.6s ease-out 3.4s infinite;transform-box:fill-box;transform-origin:center}
+.flow{opacity:0;offset-rotate:0deg}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.86)}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes growy{from{transform:scaleY(0)}}
+@keyframes pulse{0%{opacity:.75;transform:scale(1)}100%{opacity:0;transform:scale(2.8)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse,.flow{display:none}}
+@media (prefers-color-scheme:dark){[fill="#ffffff"]{fill:#0d1117}[stroke="#ffffff"]{stroke:#0d1117}[stop-color="#ffffff"]{stop-color:#0d1117}[fill="#1f2328"]{fill:#e6edf3}[stroke="#1f2328"]{stroke:#e6edf3}[stop-color="#1f2328"]{stop-color:#e6edf3}[fill="#59636e"]{fill:#9198a1}[stroke="#59636e"]{stroke:#9198a1}[stop-color="#59636e"]{stop-color:#9198a1}[fill="#d1d9e0"]{fill:#3d444d}[stroke="#d1d9e0"]{stroke:#3d444d}[stop-color="#d1d9e0"]{stop-color:#3d444d}[fill="#80611a"]{fill:#d6b25e}[stroke="#80611a"]{stroke:#d6b25e}[stop-color="#80611a"]{stop-color:#d6b25e}[fill="#6b4f78"]{fill:#c3a9d0}[stroke="#6b4f78"]{stroke:#c3a9d0}[stop-color="#6b4f78"]{stop-color:#c3a9d0}[fill="#24427c"]{fill:#93abe0}[stroke="#24427c"]{stroke:#93abe0}[stop-color="#24427c"]{stop-color:#93abe0}[fill="#a874bd"]{fill:#b785cb}[stroke="#a874bd"]{stroke:#b785cb}[stop-color="#a874bd"]{stop-color:#b785cb}[fill="#a4780e"]{fill:#c09337}[stroke="#a4780e"]{stroke:#c09337}[stop-color="#a4780e"]{stop-color:#c09337}[fill="#254c96"]{fill:#3860ac}[stroke="#254c96"]{stroke:#3860ac}[stop-color="#254c96"]{stop-color:#3860ac}[fill="#24292f"]{fill:#c9d1d9}[stroke="#24292f"]{stroke:#c9d1d9}[stop-color="#24292f"]{stop-color:#c9d1d9}[fill="#afb8c1"]{fill:#545d68}[stroke="#afb8c1"]{stroke:#545d68}[stop-color="#afb8c1"]{stop-color:#545d68}}</style>
+<rect x="0.0" y="11" width="13" height="13" rx="3" fill="#24292f"/>
+<text class="sans" x="19.0" y="22.0" font-size="15" fill="#1f2328" text-anchor="start">憲章</text>
+<rect x="67.0" y="11" width="13" height="13" rx="3" fill="#a874bd"/>
+<text class="sans" x="86.0" y="22.0" font-size="15" fill="#1f2328" text-anchor="start">行政部門</text>
+<rect x="164.0" y="11" width="13" height="13" rx="3" fill="#a4780e"/>
+<text class="sans" x="183.0" y="22.0" font-size="15" fill="#1f2328" text-anchor="start">班代大會</text>
+<rect x="261.0" y="11" width="13" height="13" rx="3" fill="#254c96"/>
+<text class="sans" x="280.0" y="22.0" font-size="15" fill="#1f2328" text-anchor="start">評議委員會</text>
+<rect x="373.0" y="11" width="13" height="13" rx="3" fill="#afb8c1"/>
+<text class="sans" x="392.0" y="22.0" font-size="15" fill="#1f2328" text-anchor="start">凍結或失效</text>
+<text class="sans" x="0.0" y="50.0" font-size="14" fill="#59636e" text-anchor="start">共 50 部・統計至 2026-12-12</text>
+<text class="sans" x="0.0" y="84.0" font-size="15" fill="#1f2328" text-anchor="start">憲章</text>
+<g class="growx" style="animation-delay:0.15s"><path d="M0.0,92.0h36.0a4,4 0 0 1 4,4v10.0a4,4 0 0 1 -4,4h-36.0z" fill="#24292f"/></g>
+<text class="sans num fade" x="48.0" y="106.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.70s">1</text>
+<text class="sans" x="0.0" y="148.0" font-size="15" fill="#59636e" text-anchor="start" font-weight="600">法律・17 部</text>
+<path d="M0,158 H480" stroke="#d1d9e0" stroke-width="1"/>
+<text class="sans" x="0.0" y="182.0" font-size="15" fill="#1f2328" text-anchor="start">主席與副主席</text>
+<g class="growx" style="animation-delay:0.15s"><path d="M0.0,190.0h116.0a4,4 0 0 1 4,4v10.0a4,4 0 0 1 -4,4h-116.0z" fill="#a874bd"/></g>
+<text class="sans num fade" x="128.0" y="204.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.70s">3</text>
+<text class="sans" x="0.0" y="236.0" font-size="15" fill="#1f2328" text-anchor="start">行政部門</text>
+<g class="growx" style="animation-delay:0.22s"><path d="M0.0,244.0h236.0a4,4 0 0 1 4,4v10.0a4,4 0 0 1 -4,4h-236.0z" fill="#a874bd"/></g>
+<text class="sans num fade" x="248.0" y="258.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.77s">6</text>
+<text class="sans" x="0.0" y="290.0" font-size="15" fill="#1f2328" text-anchor="start">班代大會</text>
+<g class="growx" style="animation-delay:0.29s"><path d="M0.0,298.0h158.0a0,0 0 0 1 0,0v18.0a0,0 0 0 1 0,0h-158.0z" fill="#a4780e"/><path d="M160.0,298.0h76.0a4,4 0 0 1 4,4v10.0a4,4 0 0 1 -4,4h-76.0z" fill="#afb8c1"/></g>
+<text class="sans num fade" x="248.0" y="312.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.84s">6</text>
+<text class="sans" x="0.0" y="344.0" font-size="15" fill="#1f2328" text-anchor="start">評議委員會</text>
+<g class="growx" style="animation-delay:0.36s"><path d="M0.0,352.0h38.0a0,0 0 0 1 0,0v18.0a0,0 0 0 1 0,0h-38.0z" fill="#254c96"/><path d="M40.0,352.0h36.0a4,4 0 0 1 4,4v10.0a4,4 0 0 1 -4,4h-36.0z" fill="#afb8c1"/></g>
+<text class="sans num fade" x="88.0" y="366.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.91s">2</text>
+<text class="sans" x="0.0" y="408.0" font-size="15" fill="#59636e" text-anchor="start" font-weight="600">命令・32 部</text>
+<path d="M0,418 H480" stroke="#d1d9e0" stroke-width="1"/>
+<text class="sans" x="0.0" y="442.0" font-size="15" fill="#1f2328" text-anchor="start">行政命令</text>
+<g class="growx" style="animation-delay:0.15s"><path d="M0.0,450.0h198.0a0,0 0 0 1 0,0v18.0a0,0 0 0 1 0,0h-198.0z" fill="#a874bd"/><path d="M200.0,450.0h156.0a4,4 0 0 1 4,4v10.0a4,4 0 0 1 -4,4h-156.0z" fill="#afb8c1"/></g>
+<text class="sans num fade" x="368.0" y="464.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.70s">9</text>
+<text class="sans" x="0.0" y="496.0" font-size="15" fill="#1f2328" text-anchor="start">班代大會命令</text>
+<g class="growx" style="animation-delay:0.22s"><path d="M0.0,504.0h278.0a0,0 0 0 1 0,0v18.0a0,0 0 0 1 0,0h-278.0z" fill="#a4780e"/><path d="M280.0,504.0h36.0a4,4 0 0 1 4,4v10.0a4,4 0 0 1 -4,4h-36.0z" fill="#afb8c1"/></g>
+<text class="sans num fade" x="328.0" y="518.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.77s">8</text>
+<text class="sans" x="0.0" y="550.0" font-size="15" fill="#1f2328" text-anchor="start">評議委員會命令</text>
+<g class="growx" style="animation-delay:0.29s"><path d="M0.0,558.0h156.0a4,4 0 0 1 4,4v10.0a4,4 0 0 1 -4,4h-156.0z" fill="#254c96"/></g>
+<text class="sans num fade" x="168.0" y="572.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.84s">4</text>
+<text class="sans" x="0.0" y="604.0" font-size="15" fill="#1f2328" text-anchor="start">選舉委員會命令</text>
+<g class="growx" style="animation-delay:0.36s"><path d="M0.0,612.0h436.0a4,4 0 0 1 4,4v10.0a4,4 0 0 1 -4,4h-436.0z" fill="#a874bd"/></g>
+<text class="sans num fade" x="448.0" y="626.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" style="animation-delay:0.91s">11</text>
+</svg>
