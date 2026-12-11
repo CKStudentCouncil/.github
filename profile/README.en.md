@@ -274,10 +274,10 @@ If you have a suggestion, send a direct message to [@cksc.81th](https://www.inst
 | Developer | Roles | Contributions |
 | --- | --- | --- |
 | Nathan Lee<br><sub>77th cohort</sub> | Speaker 79-2, Deputy Speaker 79-1 | Law and Documents System, Parliament System |
-| Chris Sun<br><sub>79th cohort (cksc80th)</sub> | Chairman 80-1, Speaker 80-2, Deputy Speaker 79-2 | Dance tickets, anniversary souvenirs, Chien Kuo and Taipei First Girls' partner shops website, four-school partner shops website (2025) |
-| Jim Tang<br><sub>79th cohort (cksc80th)</sub> | Head of InfoTech 80-1, InfoTech officer 80-2 and 81-1 | Anniversary souvenirs, dance tickets |
-| jx06T<br><sub>79th cohort (cksc80th)</sub> | Head of Events 79-2 and 80-1, Head of InfoTech 80-2 | Club database |
-| Dong Chen<br><sub>80th cohort (cksc81st)</sub> | Head of InfoTech 81-1 | Dance tickets, anniversary souvenirs |
+| Chris Sun<br><sub>79th cohort (cksc80th)</sub> | Chairman 80-1, Speaker 80-2, Deputy Speaker 79-2 | CK Tickets, CK Souvenirs, Partner Stores,  Four School Partner Shops (2025) |
+| Jim Tang<br><sub>79th cohort (cksc80th)</sub> | Head of InfoTech 80-1, InfoTech officer 80-2 and 81-1 | CK Souvenirs, CK Tickets |
+| jx06T<br><sub>79th cohort (cksc80th)</sub> | Head of Events 79-2 and 80-1, Head of InfoTech 80-2 | CK Club Hub |
+| Dong Chen<br><sub>80th cohort (cksc81st)</sub> | Head of InfoTech 81-1 | CK Tickets,  CK Souvenirs |
 
 <br>
 
