@@ -7,7 +7,7 @@
   <img alt="建中班聯, Taipei Municipal Chien Kuo High School Student Council, since 1961. Article 1 of its Constitution: CKSC is the student self-governing organisation that represents all members of Taipei Municipal Chien Kuo High School." src="https://raw.githubusercontent.com/CKStudentCouncil/.github/main/images/svg/hero-en-light.svg" width="100%">
 </picture>
 
-Under the [Constitution of the Taipei Municipal Chien Kuo High School Student Council](https://law.cksc.tw/legislation/CO001), every student at Chien Kuo is a member of CKSC.
+Under the [Constitution of the Taipei Municipal Chien Kuo High School Student Council](https://law.cksc.tw/legislation/CO001), every student at Chien Kuo High School is a member of CKSC.
 
 CKSC grew out of the class leaders' meeting in 1961. It held its first direct election of the Chairman in 1973, became the first high school in Taiwan to hold a school dance in 1987, the year hair regulations were lifted, and approved its Constitution by referendum in 2014. Under that Constitution, CKSC has three branches, the Executive Department, the Student Council and the Judicial Committee, which check and balance one another.
 
