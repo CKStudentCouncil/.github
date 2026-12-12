@@ -201,7 +201,7 @@
 | [**社團資料庫**](https://club.cksc.tw)<br><sub>club.cksc.tw・原始碼 [`ClubHub`](https://github.com/CKStudentCouncil/ClubHub)</sub> | 社團博覽會官方平台，收錄逾 50 個建中社團；互動式攤位地圖、標籤篩選、按讚與收藏 |
 | [**校慶紀念品訂購系統**](https://souvenir.cksc.tw)<br><sub>souvenir.cksc.tw・原始碼 [`Souvenir`](https://github.com/CKStudentCouncil/Souvenir)</sub> | 校慶紀念品線上訂購與訂單查詢，幹部在後台管理付款與領取 |
 | [**舞會購票系統**](https://tickets.cksc.tw)<br><sub>tickets.cksc.tw・原始碼未公開</sub> | 建中舞會（CK Party Night）官方購票：線上訂票、查詢訂單與領票，並可檢舉黃牛 |
-| **特約商店**<br><sub>原始碼 [`CKSC-Promo`](https://github.com/CKStudentCouncil/CKSC-Promo)</sub> | 建中與北一女中師生查詢特約商店、地點與優惠 |
+| [**特約商店**](https://cktfgpromo.cksc.tw)<br><sub>原始碼 [`CKSC-Promo`](https://github.com/CKStudentCouncil/CKSC-Promo)</sub> | 建中與北一女中師生查詢特約商店、地點與優惠 |
 
 **其他網站**
 
